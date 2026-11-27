@@ -1,0 +1,52 @@
+#static {
+    position: static;
+    border: 3px solid #00014e;
+    width: 250px;
+    height: 250px;
+    padding: 20px;
+}
+
+#relative {
+    position: relative;
+    border: 3px solid #00014e;
+    width: 250px;
+    height: 250px;
+    padding: 20px;
+    left: 200px;
+    top: 20px;
+}
+
+#fixed {
+    position: fixed;
+    border: 3px solid #00014e;
+    width: 250px;
+    height: 250px;
+    padding: 20px;
+    right: 200px;
+    top: 100px;
+}
+
+#parent {
+    position: relative;
+    border: 3px solid #00014e;
+    width: 250px;
+    height: 250px;
+}
+
+#absolute {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    right: 80px;
+    top: 70px;
+    background-color: #00014e;
+    color: white;
+}
+
+#sticky {
+    position: sticky;
+    padding: 20px;
+    top: 0;
+    background-color: #00014e;
+    color: white;
+}
